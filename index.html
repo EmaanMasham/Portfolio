@@ -6,6 +6,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Emaan Masham - Mathematical Engineering &amp; Cybersecurity</title>
 
+  <!-- Theme: runs before first paint to prevent a flash. Saved choice wins, else the system preference. -->
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          theme = saved;
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) theme = 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <meta name="color-scheme" content="light dark">
+  <style>
+    /* Matches the chosen theme before any stylesheet loads */
+    html[data-theme="dark"] { background: #121417; color-scheme: dark; }
+    html[data-theme="light"] { background: #F0EFED; color-scheme: light; }
+  </style>
+
   <!-- Meta data -->
   <meta name="description"
     content="Emaan Masham is a Mathematical Engineering undergraduate at Yıldız Technical University in Istanbul focusing on network security, C systems programming, and threat intelligence.">
@@ -44,14 +68,14 @@
   </script>
 
   <!-- Fav icons -->
-   <!-- Fav icons -->
-       <link rel="icon" type="image/png" href="res/icons/favicon.jpeg">
-  
-       <!-- Styles -->
-   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/png" href="res/icons/favicon.jpeg">
+
+  <!-- Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="res/lite.css" />
+  <link rel="stylesheet" href="res/theme.css" />
 </head>
 
 <body class="lite">
@@ -63,6 +87,15 @@
         <a class="lite-name" href="./" title="Go to top">Emaan Masham</a>
         <span class="lite-role">Mathematical Engineering &amp; Cybersecurity</span>
         <span class="lite-place">Istanbul, Turkey</span>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+        </button>
       </header>
 
       <section class="lite-intro">
@@ -115,7 +148,7 @@
                 failures, and defensive mitigations.</span>
             </a>
           </li>
-          
+
         </ol>
       </main>
 
@@ -132,6 +165,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
   <script src="res/lite.js"></script>
+  <script src="res/theme.js"></script>
 </body>
 
 </html>

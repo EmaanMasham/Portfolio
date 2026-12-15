@@ -1,12 +1,12 @@
-# 👋 Hi, I’m @HassaanBM
-## 👀 I’m an Experience Designer.
+### Hi, I’m Emaan Masham 👋
 
-- 🌱 I’m currently learning Python.
-- 💞️ I’m looking to collaborate on non-profit projects or projects that will help community.
-- 📫 I'm mostly active on [LinkedIn](https://www.linkedin.com/in/hassaanbinmasham/).
-- 🌐 My in-progress and super awesome [Website](https://hassaanbm.github.io/Portfolio/)
+2nd-year **Mathematical Engineering** undergraduate at **Yıldız Technical University** in Istanbul, exploring the intersection of mathematics, low-level systems, networking and cybersecurity.
 
-<!---
-HassaanBM/HassaanBM is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🔐 **Focus Areas:** Network security, C/POSIX socket programming, and threat intelligence
+- 🛠️ **Currently Building:** Systems-level security tools in C and structured incident analyses (MITRE ATT&CK & Cyber Kill Chain)
+- 🤝 **Open To:** Security research collaborations, open-source defensive tooling, and technical internships
+- 🌐 **Portfolio:** [emaanmasham.github.io/Portfolio](https://emaanmasham.github.io/Portfolio/)
+
+#### Featured Repositories
+- **[okta-2023-breach-kill-chain-analysis](https://github.com/EmaanMasham/okta-2023-breach-kill-chain-analysis)** — End-to-end breakdown of the 2023 Okta Support System breach mapped across the Cyber Kill Chain and MITRE ATT&CK framework.
+- **TCP Open Port Scanner in C** — Command-line IPv4 connect scanner built from scratch using POSIX sockets (`inet_pton`, `strtol` port validation).
